@@ -150,5 +150,5 @@ This project is intended strictly for authorized educational research, browser a
 
 Join our developer community for technical discussions, custom adapter requests, and browser automation best practices:
 
-- **Discord Community**: [Join Discord](https://discord.gg/USnVJ9YQX)
+- **Discord Community**: [Join Discord](https://discord.gg/6PrcSSQBUr)
 - **QQ Group**: 1130324020
