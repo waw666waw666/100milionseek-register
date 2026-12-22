@@ -152,4 +152,4 @@ python main.py --headless -n 1
 如果你在账号工程自动化、协议逆向、云端风控自洽或 API Key 提取落地中有任何技术疑问、适配需求或交流想法，欢迎加入我们的开发者社群：
 
 - **QQ 交流群**：1130324020
-- **Discord 社区**：[点击加入 Discord](https://discord.gg/USnVJ9YQX)
+- **Discord 社区**：[点击加入 Discord](https://discord.gg/6PrcSSQBUr)
